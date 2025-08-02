@@ -58,11 +58,13 @@ body {
     width: min(90%, 60rem);
     overflow: hidden;
     margin: 0 3rem;
+    gap: 1.5rem;
 }
 
 .header {
     background-color: var(--neutral-navy-light);
     border-radius: var(--card-border-radius);
+    grid-row: span 2;
     
 }
 
@@ -110,6 +112,19 @@ body {
 .navbar__item:hover {
     opacity: 1;   
     cursor: pointer;
+}
+
+.stat {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.stat__icon {
+    opacity: .75;
+    /* SET COLOR IN JS? */
+    background-color: var(--primary-orange);
+    height: 25%;
+       
 }
 
 
